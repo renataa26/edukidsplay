@@ -160,9 +160,49 @@ WANTED = {
         "balloon": ["party balloon"], "kite": ["kite flying"], "teddy": ["teddy bear"], "blocks": ["wooden toy blocks"],
         "crayon": ["crayons"], "paintbrush": ["paint brush"], "paper": ["white paper sheet"],
     },
+    # negara: foto bendera dari Commons (pencarian "flag of X")
+    "countries": {
+        "indonesia": ["flag of Indonesia"], "malaysia": ["flag of Malaysia"], "singapura": ["flag of Singapore"],
+        "brunei": ["flag of Brunei"], "filipina": ["flag of the Philippines"], "thailand": ["flag of Thailand"],
+        "vietnam": ["flag of Vietnam"], "myanmar": ["flag of Myanmar"], "kamboja": ["flag of Cambodia"],
+        "laos": ["flag of Laos"], "timor-leste": ["flag of East Timor"],
+        "india": ["flag of India"], "pakistan": ["flag of Pakistan"], "bangladesh": ["flag of Bangladesh"],
+        "china": ["flag of China"], "jepang": ["flag of Japan"], "korsel": ["flag of South Korea"],
+        "mongolia": ["flag of Mongolia"], "taiwan": ["flag of Taiwan"], "nepal": ["flag of Nepal"],
+        "arabsaudi": ["flag of Saudi Arabia"], "turki": ["flag of Turkey"], "iran": ["flag of Iran"],
+        "iraq": ["flag of Iraq"], "israel": ["flag of Israel"], "uea": ["flag of the United Arab Emirates"],
+        "qatar": ["flag of Qatar"], "yordania": ["flag of Jordan"], "lebanon": ["flag of Lebanon"],
+        "suriah": ["flag of Syria"], "yaman": ["flag of Yemen"], "oman": ["flag of Oman"], "kuwait": ["flag of Kuwait"],
+        "rusia": ["flag of Russia"], "kazakhstan": ["flag of Kazakhstan"], "uzbekistan": ["flag of Uzbekistan"],
+        "inggris": ["flag of the United Kingdom"], "perancis": ["flag of France"], "jerman": ["flag of Germany"],
+        "belanda": ["flag of the Netherlands"], "spanyol": ["flag of Spain"], "italia": ["flag of Italy"],
+        "portugal": ["flag of Portugal"], "yunani": ["flag of Greece"], "swiss": ["flag of Switzerland"],
+        "austria": ["flag of Austria"], "swedia": ["flag of Sweden"], "norwegia": ["flag of Norway"],
+        "denmark": ["flag of Denmark"], "finlandia": ["flag of Finland"], "irlandia": ["flag of Ireland"],
+        "polandia": ["flag of Poland"], "ukraina": ["flag of Ukraine"], "belgia": ["flag of Belgium"],
+        "hungaria": ["flag of Hungary"], "roma": ["flag of Romania"], "bulgaria": ["flag of Bulgaria"],
+        "ceska": ["flag of the Czech Republic"], "slowakia": ["flag of Slovakia"], "kroatia": ["flag of Croatia"],
+        "serbia": ["flag of Serbia"], "albania": ["flag of Albania"], "lithuania": ["flag of Latvia"],
+        "estonia": ["flag of Estonia"], "islandia": ["flag of Iceland"],
+        "mesir": ["flag of Egypt"], "maroko": ["flag of Morocco"], "aljazair": ["flag of Algeria"],
+        "tunisia": ["flag of Tunisia"], "libia": ["flag of Libya"], "sudan": ["flag of Sudan"],
+        "ethiopia": ["flag of Ethiopia"], "kenya": ["flag of Kenya"], "tanzania": ["flag of Tanzania"],
+        "uganda": ["flag of Uganda"], "nigeria": ["flag of Nigeria"], "ghana": ["flag of Ghana"],
+        "senegal": ["flag of Senegal"], "afrikaselatan": ["flag of South Africa"],
+        "madagaskar": ["flag of Madagascar"], "namibia": ["flag of Namibia"],
+        "kanada": ["flag of Canada"], "as": ["flag of the United States"], "meksiko": ["flag of Mexico"],
+        "kuba": ["flag of Cuba"], "jamaika": ["flag of Jamaica"], "haiti": ["flag of Haiti"],
+        "guatemala": ["flag of Guatemala"], "panama": ["flag of Panama"], "costarika": ["flag of Costa Rica"],
+        "brazil": ["flag of Brazil"], "argentina": ["flag of Argentina"], "chili": ["flag of Chile"],
+        "peru": ["flag of Peru"], "kolombia": ["flag of Colombia"], "venezuela": ["flag of Venezuela"],
+        "bolivia": ["flag of Bolivia"], "ekuador": ["flag of Ecuador"], "paraguay": ["flag of Paraguay"],
+        "uruguay": ["flag of Uruguay"], "guyana": ["flag of Guyana"],
+        "australia": ["flag of Australia"], "selandia": ["flag of New Zealand"],
+        "papua": ["flag of Papua New Guinea"], "fiji": ["flag of Fiji"],
+    },
 }
 
-PASTEL = {"animals": "#FFD66B", "vegetables": "#A8E6A3", "transport": "#6CCBFF", "seasons": "#B8E0E8", "objects": "#C5B3FF"}
+PASTEL = {"animals": "#FFD66B", "vegetables": "#A8E6A3", "transport": "#6CCBFF", "seasons": "#B8E0E8", "objects": "#C5B3FF", "countries": "#C9E0E8"}
 
 
 def http_json(url, tries=4, base_delay=6):

@@ -201,6 +201,12 @@ function pickVoice(lang: 'id' | 'en'): SpeechSynthesisVoice | null {
     : voices.filter(v => v.lang.toLowerCase().startsWith('id'))
   const female = pool.find(isFemale)
   if (female) return female
+  // Tidak ada perempuan untuk bahasa ini: untuk Indonesia, lebih baik pakai
+  // suara perempuan Inggris (lembut) daripada suara laki-laki Indonesia.
+  if (lang === 'id') {
+    const enFemale = voices.filter(v => v.lang.toLowerCase().startsWith('en')).find(isFemale)
+    if (enFemale) return enFemale
+  }
   if (pool.length) return lang === 'en' ? (pool.find(v => v.lang === 'en-US') ?? pool[0]) : (pool.find(v => v.lang === 'id-ID') ?? pool[0])
   // tidak ada suara bahasa itu — pakai suara perempuan apa pun agar tetap lembut
   return voices.find(isFemale) ?? voices[0] ?? null
@@ -222,8 +228,10 @@ export function speak(text: string, settings: Settings, handle: NarrationHandle 
   if (v) u.voice = v
   u.lang = v?.lang ?? (lang === 'en' ? 'en-US' : 'id-ID')
   u.rate = settings.rate
-  // suara perempuan lembut: pitch sedikit di atas natural, jangan tinggi seperti anak kecil
-  u.pitch = 1.15
+  // Andika (Indonesia) satu-satunya suara lokal dan berjenis kelamin laki.
+  // Turunkan pitch ke 1.05 agar terdengar lebih lembut dan tidak kaku.
+  // Zira (perempuan Inggris) akan dipakai otomatis jika browser mengeksposnya.
+  u.pitch = 1.05
   u.volume = settings.narratorVol
   u.onend = () => { if (currentUtter === u) { currentUtter = null; handle.onend?.() } }
   u.onerror = () => { if (currentUtter === u) { currentUtter = null; handle.onend?.() } }

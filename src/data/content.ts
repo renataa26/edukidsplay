@@ -12,6 +12,7 @@ export const CATEGORIES: { id: CategoryId; title: string; subtitle: string; colo
   { id: 'animals', title: 'Mengenal Hewan', subtitle: 'Ayo dengar suara hewan!', color: '#FFB5CC', titleEn: 'Learn Animals', subtitleEn: 'Listen to animal sounds!' },
   { id: 'vegetables', title: 'Mengenal Sayuran', subtitle: 'Sayuran itu sehat, lho!', color: '#A8E6A3', titleEn: 'Learn Vegetables', subtitleEn: 'Vegetables are healthy!' },
   { id: 'transport', title: 'Mengenal Transportasi', subtitle: 'Darat, udara, dan air!', color: '#6CCBFF', titleEn: 'Learn Transportation', subtitleEn: 'Land, air, and water!' },
+  { id: 'countries', title: 'Mengenal Negara', subtitle: 'Negara-negara di dunia!', color: '#C9E0E8', titleEn: 'Learn Countries', subtitleEn: 'Countries around the world!' },
   { id: 'body', title: 'Tubuh Manusia', subtitle: 'Kenali tubuh kita!', color: '#C5B3FF', titleEn: 'Human Body', subtitleEn: 'Know our body!' },
 ]
 
@@ -32,7 +33,7 @@ export const ENAMES: Record<string, string> = {
   hedgehog: 'Hedgehog', raccoon: 'Raccoon', sloth: 'Sloth', koala: 'Koala', kangaroo: 'Kangaroo',
   chimpanzee: 'Chimpanzee', gorilla: 'Gorilla', orangutan: 'Orangutan', hyena: 'Hyena', cheetah: 'Cheetah',
   leopard: 'Leopard', panther: 'Panther', bison: 'Bison', yak: 'Yak', llama: 'Llama', alpaca: 'Alpaca',
-  goose: 'Goose', turkey: 'Turkey', peacock2: 'Blue peacock', flamingo: 'Flamingo', stork: 'Stork',
+  goose: 'Goose', peacock2: 'Blue peacock', flamingo: 'Flamingo', stork: 'Stork',
   heron: 'Heron', swan: 'Swan', dove: 'Dove', sparrow: 'Sparrow', woodpecker: 'Woodpecker',
   frog2: 'Green frog', toad: 'Toad', salamander: 'Salamander', newt: 'Newt', chameleon: 'Chameleon',
   gecko: 'Gecko', iguana: 'Iguana', cobra: 'Cobra', alligator: 'Alligator',
@@ -173,7 +174,6 @@ export const ANIMALS: LearningItem[] = [
   { id: 'llama', name: 'Llama', category: 'animals', narration: 'Ini llama. Llama punya leher panjang.', color: '#F2E4D9', sfx: 'camel' },
   { id: 'alpaca', name: 'Alpaca', category: 'animals', narration: 'Ini alpaca. Alpaca punya bulu halus.', color: '#F2E9E0', sfx: 'camel' },
   { id: 'goose', name: 'Angsa Liar', category: 'animals', narration: 'Ini angsa liar. Angsa liar berbunyi kwek kwek keras.', color: '#E8F0E0', sfx: 'goose' },
-  { id: 'turkey', name: 'Turki', category: 'animals', narration: 'Ini ayam turki. Ayam turki berbunyi gluk gluk.', color: '#C9A88A', sfx: 'cluck' },
   { id: 'peacock2', name: 'Merak Biru', category: 'animals', narration: 'Ini merak biru. Ekor merak biru berwarna-warni.', color: '#6A9FD8', sfx: 'chirp' },
   { id: 'flamingo', name: 'Flamingo', category: 'animals', narration: 'Ini flamingo. Flamingo berwarna merah muda.', color: '#FFB5CC', sfx: 'squawk' },
   { id: 'stork', name: 'Bangau', category: 'animals', narration: 'Ini bangau. Bangau berjalan di air.', color: '#E8E8F0', sfx: 'click' },
@@ -398,6 +398,58 @@ export const SEASONS: LearningItem[] = [
   { id: 'angin', name: 'Musim Angin', category: 'seasons', narration: 'Ini musim angin. Angin bertiup kencang.', color: '#D9F2E4', sfx: 'wind', enSay: 'This is the windy season. The wind blows strongly.' },
 ]
 
+/* ---------------- Negara-negara ---------------- */
+const COUNTRY_LIST: [string, string, string][] = [
+  // id, nama Indonesia, nama Inggris
+  ['indonesia', 'Indonesia', 'Indonesia'], ['malaysia', 'Malaysia', 'Malaysia'], ['singapura', 'Singapura', 'Singapore'],
+  ['brunei', 'Brunei', 'Brunei'], ['filipina', 'Filipina', 'Philippines'], ['thailand', 'Thailand', 'Thailand'],
+  ['vietnam', 'Vietnam', 'Vietnam'], ['myanmar', 'Myanmar', 'Myanmar'], ['kamboja', 'Kamboja', 'Cambodia'],
+  ['laos', 'Laos', 'Laos'], ['timor-leste', 'Timor Leste', 'Timor-Leste'],
+  ['india', 'India', 'India'], ['pakistan', 'Pakistan', 'Pakistan'], ['bangladesh', 'Bangladesh', 'Bangladesh'],
+  ['china', 'Tiongkok', 'China'], ['jepang', 'Jepang', 'Japan'], ['korsel', 'Korea Selatan', 'South Korea'],
+  ['mongolia', 'Mongolia', 'Mongolia'], ['taiwan', 'Taiwan', 'Taiwan'], ['nepal', 'Nepal', 'Nepal'],
+  ['arabsaudi', 'Arab Saudi', 'Saudi Arabia'], ['turki', 'Turki', 'Turkey'], ['iran', 'Iran', 'Iran'],
+  ['iraq', 'Irak', 'Iraq'], ['israel', 'Israel', 'Israel'], ['uea', 'Uni Emirat Arab', 'United Arab Emirates'],
+  ['qatar', 'Qatar', 'Qatar'], ['yordania', 'Yordania', 'Jordan'], ['lebanon', 'Lebanon', 'Lebanon'],
+  ['suriah', 'Suriah', 'Syria'], ['yaman', 'Yaman', 'Yemen'], ['oman', 'Oman', 'Oman'], ['kuwait', 'Kuwait', 'Kuwait'],
+  ['rusia', 'Rusia', 'Russia'], ['kazakhstan', 'Kazakhstan', 'Kazakhstan'], ['uzbekistan', 'Uzbekistan', 'Uzbekistan'],
+  ['inggris', 'Inggris', 'United Kingdom'], ['perancis', 'Perancis', 'France'], ['jerman', 'Jerman', 'Germany'],
+  ['belanda', 'Belanda', 'Netherlands'], ['spanyol', 'Spanyol', 'Spain'], ['italia', 'Italia', 'Italy'],
+  ['portugal', 'Portugal', 'Portugal'], ['yunani', 'Yunani', 'Greece'], ['swiss', 'Swiss', 'Switzerland'],
+  ['austria', 'Austria', 'Austria'], ['swedia', 'Swedia', 'Sweden'], ['norwegia', 'Norwegia', 'Norway'],
+  ['denmark', 'Denmark', 'Denmark'], ['finlandia', 'Finlandia', 'Finland'], ['irlandia', 'Irlandia', 'Ireland'],
+  ['polandia', 'Polandia', 'Poland'], ['ukraina', 'Ukraina', 'Ukraine'], ['belgia', 'Belgia', 'Belgium'],
+  ['hungaria', 'Hungaria', 'Hungary'], ['roma', 'Rumania', 'Romania'], ['bulgaria', 'Bulgaria', 'Bulgaria'],
+  ['ceska', 'Ceko', 'Czechia'], ['slowakia', 'Slowakia', 'Slovakia'], ['kroatia', 'Kroatia', 'Croatia'],
+  ['serbia', 'Serbia', 'Serbia'], ['albania', 'Albania', 'Albania'], ['lithuania', 'Lituania', 'Latvia'],
+  ['estonia', 'Estonia', 'Estonia'], ['islandia', 'Islandia', 'Iceland'],
+  ['mesir', 'Mesir', 'Egypt'], ['maroko', 'Maroko', 'Morocco'], ['aljazair', 'Aljazair', 'Algeria'],
+  ['tunisia', 'Tunisia', 'Tunisia'], ['libia', 'Libia', 'Libya'], ['sudan', 'Sudan', 'Sudan'],
+  ['ethiopia', 'Etiopia', 'Ethiopia'], ['kenya', 'Kenya', 'Kenya'], ['tanzania', 'Tanzania', 'Tanzania'],
+  ['uganda', 'Uganda', 'Uganda'], ['nigeria', 'Nigeria', 'Nigeria'], ['ghana', 'Ghana', 'Ghana'],
+  ['senegal', 'Senegal', 'Senegal'], ['afrikaselatan', 'Afrika Selatan', 'South Africa'],
+  ['madagaskar', 'Madagaskar', 'Madagascar'], ['namibia', 'Namibia', 'Namibia'],
+  ['kanada', 'Kanada', 'Canada'], ['as', 'Amerika Serikat', 'United States'], ['meksiko', 'Meksiko', 'Mexico'],
+  ['kuba', 'Kuba', 'Cuba'], ['jamaika', 'Jamaika', 'Jamaica'], ['haiti', 'Haiti', 'Haiti'],
+  ['guatemala', 'Guatemala', 'Guatemala'], ['panama', 'Panama', 'Panama'], ['costarika', 'Kosta Rika', 'Costa Rica'],
+  ['brazil', 'Brasil', 'Brazil'], ['argentina', 'Argentina', 'Argentina'], ['chili', 'Chili', 'Chile'],
+  ['peru', 'Peru', 'Peru'], ['kolombia', 'Kolombia', 'Colombia'], ['venezuela', 'Venezuela', 'Venezuela'],
+  ['bolivia', 'Bolivia', 'Bolivia'], ['ekuador', 'Ekuador', 'Ecuador'], ['paraguay', 'Paraguay', 'Paraguay'],
+  ['uruguay', 'Uruguay', 'Uruguay'], ['guyana', 'Guyana', 'Guyana'],
+  ['australia', 'Australia', 'Australia'], ['selandia', 'Selandia Baru', 'New Zealand'],
+  ['papua', 'Papua Nugini', 'Papua New Guinea'], ['fiji', 'Fiji', 'Fiji'],
+]
+
+export const COUNTRIES: LearningItem[] = COUNTRY_LIST.map(([id, name, en]) => ({
+  id,
+  name,
+  category: 'countries' as const,
+  narration: `Ini negara ${name}.`,
+  color: PASTEL_LETTER[(name.charCodeAt(0) + name.length) % PASTEL_LETTER.length],
+  sfx: 'ding',
+  enSay: `This is ${en}.`,
+}))
+
 export const ALL_ITEMS: Record<CategoryId, LearningItem[]> = {
   animals: ANIMALS,
   vegetables: VEGETABLES,
@@ -409,6 +461,7 @@ export const ALL_ITEMS: Record<CategoryId, LearningItem[]> = {
   colors: COLORS,
   objects: OBJECTS,
   seasons: SEASONS,
+  countries: COUNTRIES,
 }
 
 export const TRANSPORT_GROUPS: { id: string; title: string; icon: string }[] = [
@@ -437,7 +490,7 @@ const ANIMAL_HABITAT: Record<string, 'darat' | 'air' | 'darat-air'> = {
   hedgehog: 'darat', raccoon: 'darat', sloth: 'darat', koala: 'darat', kangaroo: 'darat',
   chimpanzee: 'darat', gorilla: 'darat', orangutan: 'darat', hyena: 'darat', cheetah: 'darat',
   leopard: 'darat', panther: 'darat', bison: 'darat', yak: 'darat', llama: 'darat', alpaca: 'darat',
-  goose: 'darat-air', turkey: 'darat', peacock2: 'darat', flamingo: 'darat-air', stork: 'darat-air',
+  goose: 'darat-air', peacock2: 'darat', flamingo: 'darat-air', stork: 'darat-air',
   heron: 'darat-air', swan: 'darat-air', dove: 'darat', sparrow: 'darat', woodpecker: 'darat',
   chameleon: 'darat', iguana: 'darat',
   // air

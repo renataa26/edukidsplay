@@ -910,5 +910,635 @@
   "license": "CC BY-SA 3.0",
   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
   "source": "https://commons.wikimedia.org/wiki/File:Paonroue.JPG"
+ },
+ "countries/afrikaselatan": {
+  "file": "Flag of afrikaselatan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/albania": {
+  "file": "Flag of albania",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/aljazair": {
+  "file": "Flag of aljazair",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/arabsaudi": {
+  "file": "Flag of arabsaudi",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/argentina": {
+  "file": "Flag of argentina",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/as": {
+  "file": "Flag of as",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/australia": {
+  "file": "Flag of australia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/austria": {
+  "file": "Flag of austria",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/bangladesh": {
+  "file": "Flag of bangladesh",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/belanda": {
+  "file": "Flag of belanda",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/belgia": {
+  "file": "Flag of belgia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/bolivia": {
+  "file": "Flag of bolivia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/brazil": {
+  "file": "Flag of brazil",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/brunei": {
+  "file": "Flag of brunei",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/bulgaria": {
+  "file": "Flag of bulgaria",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/ceska": {
+  "file": "Flag of ceska",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/chili": {
+  "file": "Flag of chili",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/china": {
+  "file": "Flag of china",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/costarika": {
+  "file": "Flag of costarika",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/denmark": {
+  "file": "Flag of denmark",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/ekuador": {
+  "file": "Flag of ekuador",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/estonia": {
+  "file": "Flag of estonia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/ethiopia": {
+  "file": "Flag of ethiopia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/fiji": {
+  "file": "Flag of fiji",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/filipina": {
+  "file": "Flag of filipina",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/finlandia": {
+  "file": "Flag of finlandia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/ghana": {
+  "file": "Flag of ghana",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/guatemala": {
+  "file": "Flag of guatemala",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/guyana": {
+  "file": "Flag of guyana",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/haiti": {
+  "file": "Flag of haiti",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/hungaria": {
+  "file": "Flag of hungaria",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/india": {
+  "file": "Flag of india",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/indonesia": {
+  "file": "Flag of indonesia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/inggris": {
+  "file": "Flag of inggris",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/iran": {
+  "file": "Flag of iran",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/iraq": {
+  "file": "Flag of iraq",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/irlandia": {
+  "file": "Flag of irlandia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/islandia": {
+  "file": "Flag of islandia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/israel": {
+  "file": "Flag of israel",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/italia": {
+  "file": "Flag of italia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/jamaika": {
+  "file": "Flag of jamaika",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/jepang": {
+  "file": "Flag of jepang",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/jerman": {
+  "file": "Flag of jerman",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kamboja": {
+  "file": "Flag of kamboja",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kanada": {
+  "file": "Flag of kanada",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kazakhstan": {
+  "file": "Flag of kazakhstan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kenya": {
+  "file": "Flag of kenya",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kolombia": {
+  "file": "Flag of kolombia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/korsel": {
+  "file": "Flag of korsel",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kroatia": {
+  "file": "Flag of kroatia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kuba": {
+  "file": "Flag of kuba",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/kuwait": {
+  "file": "Flag of kuwait",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/laos": {
+  "file": "Flag of laos",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/lebanon": {
+  "file": "Flag of lebanon",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/libia": {
+  "file": "Flag of libia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/lithuania": {
+  "file": "Flag of lithuania",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/madagaskar": {
+  "file": "Flag of madagaskar",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/malaysia": {
+  "file": "Flag of malaysia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/maroko": {
+  "file": "Flag of maroko",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/meksiko": {
+  "file": "Flag of meksiko",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/mesir": {
+  "file": "Flag of mesir",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/mongolia": {
+  "file": "Flag of mongolia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/myanmar": {
+  "file": "Flag of myanmar",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/namibia": {
+  "file": "Flag of namibia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/nepal": {
+  "file": "Flag of nepal",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/nigeria": {
+  "file": "Flag of nigeria",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/norwegia": {
+  "file": "Flag of norwegia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/oman": {
+  "file": "Flag of oman",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/pakistan": {
+  "file": "Flag of pakistan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/panama": {
+  "file": "Flag of panama",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/papua": {
+  "file": "Flag of papua",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/paraguay": {
+  "file": "Flag of paraguay",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/perancis": {
+  "file": "Flag of perancis",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/peru": {
+  "file": "Flag of peru",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/polandia": {
+  "file": "Flag of polandia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/portugal": {
+  "file": "Flag of portugal",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/qatar": {
+  "file": "Flag of qatar",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/roma": {
+  "file": "Flag of roma",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/rusia": {
+  "file": "Flag of rusia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/selandia": {
+  "file": "Flag of selandia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/senegal": {
+  "file": "Flag of senegal",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/serbia": {
+  "file": "Flag of serbia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/singapura": {
+  "file": "Flag of singapura",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/slowakia": {
+  "file": "Flag of slowakia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/spanyol": {
+  "file": "Flag of spanyol",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/sudan": {
+  "file": "Flag of sudan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/suriah": {
+  "file": "Flag of suriah",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/swedia": {
+  "file": "Flag of swedia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/swiss": {
+  "file": "Flag of swiss",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/taiwan": {
+  "file": "Flag of taiwan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/tanzania": {
+  "file": "Flag of tanzania",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/thailand": {
+  "file": "Flag of thailand",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/timor-leste": {
+  "file": "Flag of timor-leste",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/tunisia": {
+  "file": "Flag of tunisia",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/turki": {
+  "file": "Flag of turki",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/uea": {
+  "file": "Flag of uea",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/uganda": {
+  "file": "Flag of uganda",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/ukraina": {
+  "file": "Flag of ukraina",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/uruguay": {
+  "file": "Flag of uruguay",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/uzbekistan": {
+  "file": "Flag of uzbekistan",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/venezuela": {
+  "file": "Flag of venezuela",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/vietnam": {
+  "file": "Flag of vietnam",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/yaman": {
+  "file": "Flag of yaman",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/yordania": {
+  "file": "Flag of yordania",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
+ },
+ "countries/yunani": {
+  "file": "Flag of yunani",
+  "license": "Public domain (bendera)",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/Category:Flags_of_countries"
  }
 }

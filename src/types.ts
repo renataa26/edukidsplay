@@ -6,7 +6,7 @@ export const PASTEL_LETTER = ['#FFE08A', '#FFD6E7', '#D6F2FF', '#E2F4D9', '#EDE4
 /* Warna kartu angka */
 export const NUMBER_COLORS = ['#FFD6E7', '#D6F2FF', '#FFF3C4', '#E2F4D9', '#EDE4F7', '#FFE4B5', '#DCEFFF', '#FFDCD6', '#E4F5E0', '#F3E6FF', '#FFE0D1', '#D9F2C8', '#FFE8C7', '#E0F4FF', '#FFF0D4', '#FFC9D6', '#D6F2E4', '#FFF8E7', '#E4E4F7', '#FFE8D9']
 
-export type CategoryId = 'animals' | 'vegetables' | 'transport' | 'body' | 'organs' | 'alphabet' | 'numbers' | 'colors' | 'objects' | 'seasons'
+export type CategoryId = 'animals' | 'vegetables' | 'transport' | 'body' | 'organs' | 'alphabet' | 'numbers' | 'colors' | 'objects' | 'seasons' | 'countries'
 
 export interface LearningItem {
   id: string

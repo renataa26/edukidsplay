@@ -4,7 +4,7 @@ import { LearningCard } from '../components/LearningCard'
 import { Photo } from '../components/Photo'
 import { EmojiArt, LetterArt, NumberArt } from '../components/EmojiArt'
 import { AnimalArt, VegetableArt, VehicleArt, OrganArt, CategoryArt } from '../art/Illustrations'
-import { ANIMALS, VEGETABLES, TRANSPORT, TRANSPORT_GROUPS, ORGANS, CATEGORIES, ALPHABET, NUMBERS, COLORS, OBJECTS, SEASONS, itemName, animalGroup, ANIMAL_GROUPS } from '../data/content'
+import { ANIMALS, VEGETABLES, TRANSPORT, TRANSPORT_GROUPS, ORGANS, CATEGORIES, ALPHABET, NUMBERS, COLORS, OBJECTS, SEASONS, COUNTRIES, itemName, animalGroup, ANIMAL_GROUPS } from '../data/content'
 import type { LearningItem } from '../types'
 import { useStore } from '../hooks/useStore'
 
@@ -23,6 +23,7 @@ export function CategoryPage() {
   if (cat === 'colors') return <ListPage title={tr('Mengenal Warna', 'Learn Colors')} hint={tr('Tekan warna untuk mendengar!', 'Tap a color to hear it!')} items={COLORS} art={id => { const it = COLORS.find(a => a.id === id)!; return <div className="w-full h-full rounded-[20px]" style={{ background: it.color, border: '4px solid rgba(52,67,90,0.15)' }} /> }} />
   if (cat === 'seasons') return <ListPage title={tr('Mengenal Musim', 'Learn Seasons')} hint={tr('Tekan musim untuk mendengar!', 'Tap a season to hear it!')} items={SEASONS} art={id => <Photo category="seasons" id={id} alt={SEASONS.find(a => a.id === id)?.name ?? id} fallback={<EmojiArt emoji="🌦️" label={SEASONS.find(a => a.id === id)?.name} />} />} />
   if (cat === 'objects') return <ListPage title={tr('Mengenal Barang', 'Learn Objects')} hint={tr('Tekan barang untuk mendengar!', 'Tap an object to hear it!')} items={OBJECTS} art={id => <Photo category="objects" id={id} alt={OBJECTS.find(a => a.id === id)?.name ?? id} fallback={<CategoryArt id="objects" />} />} />
+  if (cat === 'countries') return <ListPage title={tr('Mengenal Negara', 'Learn Countries')} hint={tr('Tekan negara untuk mendengar!', 'Tap a country to hear it!')} items={COUNTRIES} art={id => <Photo category="countries" id={id} alt={COUNTRIES.find(a => a.id === id)?.name ?? id} fallback={<EmojiArt emoji="🌍" label={COUNTRIES.find(a => a.id === id)?.name} />} />} />
   const known = CATEGORIES.find(c => c.id === cat)
   return known ? null : <Navigate to="/" replace />
 }
