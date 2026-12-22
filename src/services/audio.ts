@@ -193,23 +193,12 @@ export function stopNarration() {
 function pickVoice(lang: 'id' | 'en'): SpeechSynthesisVoice | null {
   if (!speechAvailable()) return null
   const voices = window.speechSynthesis.getVoices()
-  // Suara narator perempuan lembut: prioritaskan voice perempuan yang diketahui.
-  const FEMALE = ['damayanti', 'gadis', 'female', 'wanita', 'zira', 'samantha', 'aria', 'jenny', 'google us english', 'google uk english female', 'karen', 'moira', 'tessa', 'fiona', 'serena', 'nicky', 'eva', 'susan', 'catherine', 'libby', 'sonia', 'natasha', 'clara', 'elsa', 'ida', 'paulina', 'halina', 'laura', 'salli', 'kimberly', 'joanna', 'kendra', 'ivy', 'mia', 'lupe', 'penelope', 'lucia', 'isle', 'olivia', 'amy', 'emma', 'bianca', 'veena', 'rishi', 'marlene', 'vicki', 'anna', 'ellen', 'sara', 'katja', 'maja', 'yelda', 'milena']
-  const isFemale = (v: SpeechSynthesisVoice) => FEMALE.some(n => v.name.toLowerCase().includes(n))
+  // Utamakan suara yang sesuai bahasa agar pengucapan jelas (Andika untuk Indonesia).
   const pool = lang === 'en'
     ? voices.filter(v => v.lang.toLowerCase().startsWith('en'))
     : voices.filter(v => v.lang.toLowerCase().startsWith('id'))
-  const female = pool.find(isFemale)
-  if (female) return female
-  // Tidak ada perempuan untuk bahasa ini: untuk Indonesia, lebih baik pakai
-  // suara perempuan Inggris (lembut) daripada suara laki-laki Indonesia.
-  if (lang === 'id') {
-    const enFemale = voices.filter(v => v.lang.toLowerCase().startsWith('en')).find(isFemale)
-    if (enFemale) return enFemale
-  }
   if (pool.length) return lang === 'en' ? (pool.find(v => v.lang === 'en-US') ?? pool[0]) : (pool.find(v => v.lang === 'id-ID') ?? pool[0])
-  // tidak ada suara bahasa itu — pakai suara perempuan apa pun agar tetap lembut
-  return voices.find(isFemale) ?? voices[0] ?? null
+  return voices[0] ?? null
 }
 
 export interface NarrationHandle { onend?: () => void }
@@ -228,10 +217,8 @@ export function speak(text: string, settings: Settings, handle: NarrationHandle 
   if (v) u.voice = v
   u.lang = v?.lang ?? (lang === 'en' ? 'en-US' : 'id-ID')
   u.rate = settings.rate
-  // Andika (Indonesia) satu-satunya suara lokal dan berjenis kelamin laki.
-  // Turunkan pitch ke 1.05 agar terdengar lebih lembut dan tidak kaku.
-  // Zira (perempuan Inggris) akan dipakai otomatis jika browser mengeksposnya.
-  u.pitch = 1.05
+  // Suara Andika (laki-laki Indonesia): pengucapan paling jelas untuk bahasa Indonesia.
+  u.pitch = 1.0
   u.volume = settings.narratorVol
   u.onend = () => { if (currentUtter === u) { currentUtter = null; handle.onend?.() } }
   u.onerror = () => { if (currentUtter === u) { currentUtter = null; handle.onend?.() } }
