@@ -1,0 +1,914 @@
+{
+ "animals/cat": {
+  "title": "Cat",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Siam_lilacpoint.jpg/960px-Siam_lilacpoint.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Cat",
+  "license": "Wikimedia Commons"
+ },
+ "animals/dog": {
+  "file": "File:Dülmen, Hausdülmen, Golden Retriever -- 2022 -- 5945.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+  "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Golden_Retriever_--_2022_--_5945.jpg"
+ },
+ "animals/cow": {
+  "title": "Cattle",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg/960px-Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Cattle",
+  "license": "Wikimedia Commons"
+ },
+ "animals/chicken": {
+  "title": "Chicken",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Chicken",
+  "license": "Wikimedia Commons"
+ },
+ "animals/duck": {
+  "title": "Duck",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Bucephala-albeola-010.jpg/960px-Bucephala-albeola-010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Duck",
+  "license": "Wikimedia Commons"
+ },
+ "animals/goat": {
+  "title": "Goat",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hausziege_04.jpg/960px-Hausziege_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Goat",
+  "license": "Wikimedia Commons"
+ },
+ "animals/horse": {
+  "title": "Horse",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nokota_Horses_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Horse",
+  "license": "Wikimedia Commons"
+ },
+ "animals/bird": {
+  "title": "Bird",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleiber_Flug.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Bird",
+  "license": "Wikimedia Commons"
+ },
+ "animals/elephant": {
+  "title": "Elephant",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/960px-African_Bush_Elephant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Elephant",
+  "license": "Wikimedia Commons"
+ },
+ "animals/lion": {
+  "title": "Lion",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/960px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Lion",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/cabbage": {
+  "title": "Cabbage",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cabbage_and_cross_section_on_white.jpg/960px-Cabbage_and_cross_section_on_white.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Cabbage",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/pumpkin": {
+  "title": "Pumpkin",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/960px-FrenchMarketPumpkinsB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Pumpkin",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/kangkung": {
+  "title": "Water spinach",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/N_Ipoa_D1600.JPG/960px-N_Ipoa_D1600.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Water_spinach",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/sawi": {
+  "title": "Bok choy",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bok_Choy_%2849553125456%29.jpg/960px-Bok_Choy_%2849553125456%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Bok_choy",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/cauliflower": {
+  "title": "Cauliflower",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/960px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Cauliflower",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/paprika": {
+  "title": "Bell pepper",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Green-Yellow-Red-Pepper-2009.jpg/960px-Green-Yellow-Red-Pepper-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Bell_pepper",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/onion": {
+  "title": "Onion",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/960px-Mixed_onions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Onion",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/mushroom": {
+  "title": "Mushroom",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sparrige_Sch%C3%BCppling_%28Pholiota_squarrosa%29.jpg/960px-Sparrige_Sch%C3%BCppling_%28Pholiota_squarrosa%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Mushroom",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/beans": {
+  "title": "Green bean",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Heaps_of_beans.jpg/960px-Heaps_of_beans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Green_bean",
+  "license": "Wikimedia Commons"
+ },
+ "vegetables/lettuce": {
+  "title": "Lettuce",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Iceberg_lettuce_in_SB.jpg/960px-Iceberg_lettuce_in_SB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Lettuce",
+  "license": "Wikimedia Commons"
+ },
+ "organs/brain": {
+  "title": "Human brain",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brain_autopsy_lateral_view.jpg/960px-Brain_autopsy_lateral_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Human_brain",
+  "license": "Wikimedia Commons"
+ },
+ "organs/heart": {
+  "title": "Heart",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Heart_anterior_exterior_view.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "page": "https://en.wikipedia.org/wiki/Heart",
+  "license": "Wikimedia Commons"
+ },
+ "organs/lungs": {
+  "title": "Lung",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lungs_diagram_detailed.svg/960px-Lungs_diagram_detailed.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Lung",
+  "license": "Wikimedia Commons"
+ },
+ "organs/stomach": {
+  "title": "Stomach",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gray1046.svg/960px-Gray1046.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Stomach",
+  "license": "Wikimedia Commons"
+ },
+ "organs/intestines": {
+  "title": "Small intestine",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tractus_intestinalis_intestinum_tenue.svg/960px-Tractus_intestinalis_intestinum_tenue.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Small_intestine",
+  "license": "Wikimedia Commons"
+ },
+ "organs/kidneys": {
+  "title": "Kidney",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Blausen_0592_KidneyAnatomy_01.png/960px-Blausen_0592_KidneyAnatomy_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "page": "https://en.wikipedia.org/wiki/Kidney",
+  "license": "Wikimedia Commons"
+ },
+ "animals/turtle": {
+  "file": "File:Tortoise portrait.JPG",
+  "license": "CC BY 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Moise_Nicu\" title=\"User:Moise Nicu\">Moise Nicu</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:Tortoise_portrait.JPG"
+ },
+ "vegetables/carrot": {
+  "file": "File:Carrots of many colors.jpg",
+  "license": "Public domain",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Carrots_of_many_colors.jpg"
+ },
+ "vegetables/bittergourd": {
+  "file": "File:Momordica charantia 22052014.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<p><a href=\"//commons.wikimedia.org/wiki/User:JDP90\" class=\"mw-redirect\" title=\"User:JDP90\">Joydeep</a>\n</p>",
+  "source": "https://commons.wikimedia.org/wiki/File:Momordica_charantia_22052014.jpg"
+ },
+ "vegetables/corn": {
+  "file": "File:Dülmen, Hausdülmen, Maisfeld am Sythener Hellweg -- 2021 -- 1840.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+  "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Maisfeld_am_Sythener_Hellweg_--_2021_--_1840.jpg"
+ },
+ "vegetables/cassava": {
+  "file": "File:Cassava tubers 01.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Cassava_tubers_01.jpg"
+ },
+ "transport/delman": {
+  "file": "File:Joki dan kuda delman.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mediaonus\" title=\"User:Mediaonus\">Mediaonus</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:Joki_dan_kuda_delman.jpg"
+ },
+ "transport/boat": {
+  "file": "File:Sailboat on water at sunset.jpg",
+  "license": "CC0",
+  "artist": "Johannes Plenio",
+  "source": "https://commons.wikimedia.org/wiki/File:Sailboat_on_water_at_sunset.jpg"
+ },
+ "transport/truck": {
+  "file": "File:Mercedes-Benz Arocs - dump truck version (1).JPG",
+  "license": "CC BY 3.0 de",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:High_Contrast\" title=\"User:High Contrast\">High Contrast</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arocs_-_dump_truck_version_(1).JPG"
+ },
+ "transport/bus": {
+  "file": "File:2026-03-27 D500-2061 Achim-Lammerts Bus-595-Rheinzabern.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<bdi><a href=\"//commons.wikimedia.org/wiki/User:Syntaxys\" title=\"User:Syntaxys\">Achim Lammerts (Syntaxys)</a></bdi>",
+  "source": "https://commons.wikimedia.org/wiki/File:2026-03-27_D500-2061_Achim-Lammerts_Bus-595-Rheinzabern.jpg"
+ },
+ "transport/hotair": {
+  "file": "File:Cappadocia Balloon Inflating Wikimedia Commons.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Benh\" title=\"User:Benh\">Benh LIEU SONG</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/75729488@N03\">Flickr</a>)",
+  "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_Balloon_Inflating_Wikimedia_Commons.JPG"
+ },
+ "seasons/hujan": {
+  "file": "en.wikipedia:Rain",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Rain"
+ },
+ "seasons/kemarau": {
+  "file": "en.wikipedia:Drought",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Drought"
+ },
+ "seasons/semi": {
+  "file": "en.wikipedia:Spring (season)",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Spring_(season)"
+ },
+ "seasons/panas": {
+  "file": "en.wikipedia:Summer",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Summer"
+ },
+ "seasons/gugur": {
+  "file": "en.wikipedia:Autumn",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Autumn"
+ },
+ "seasons/dingin": {
+  "file": "en.wikipedia:Winter",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Winter"
+ },
+ "seasons/banjir": {
+  "file": "en.wikipedia:Flood",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Flood"
+ },
+ "seasons/angin": {
+  "file": "en.wikipedia:Wind",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Wind"
+ },
+ "objects/book": {
+  "file": "en.wikipedia:Book",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Book"
+ },
+ "objects/pencil": {
+  "file": "en.wikipedia:Pencil",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Pencil"
+ },
+ "objects/ruler": {
+  "file": "en.wikipedia:Ruler",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Ruler"
+ },
+ "objects/scissors": {
+  "file": "en.wikipedia:Scissors",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Scissors"
+ },
+ "objects/glue": {
+  "file": "en.wikipedia:Glue stick",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Glue_stick"
+ },
+ "objects/backpack": {
+  "file": "en.wikipedia:Backpack",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Backpack"
+ },
+ "objects/shoes": {
+  "file": "en.wikipedia:Sneakers",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Sneakers"
+ },
+ "objects/hat": {
+  "file": "en.wikipedia:Baseball cap",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Baseball_cap"
+ },
+ "objects/umbrella": {
+  "file": "en.wikipedia:Umbrella",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Umbrella"
+ },
+ "objects/clock": {
+  "file": "en.wikipedia:Alarm clock",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Alarm_clock"
+ },
+ "objects/key": {
+  "file": "en.wikipedia:Key (lock)",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Lock_and_key"
+ },
+ "objects/spoon": {
+  "file": "en.wikipedia:Spoon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Spoon"
+ },
+ "objects/fork": {
+  "file": "en.wikipedia:Fork",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Fork"
+ },
+ "objects/plate": {
+  "file": "en.wikipedia:Plate (dishware)",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Plate_(dishware)"
+ },
+ "objects/cup": {
+  "file": "en.wikipedia:Mug",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Mug"
+ },
+ "objects/lamp": {
+  "file": "en.wikipedia:Table lamp",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Light_fixture"
+ },
+ "objects/phone": {
+  "file": "en.wikipedia:Smartphone",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Smartphone"
+ },
+ "objects/tv": {
+  "file": "en.wikipedia:Television set",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Television_set"
+ },
+ "objects/computer": {
+  "file": "en.wikipedia:Laptop",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Laptop"
+ },
+ "objects/drum": {
+  "file": "en.wikipedia:Drum",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Drum"
+ },
+ "objects/piano": {
+  "file": "en.wikipedia:Piano",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Piano"
+ },
+ "objects/balloon": {
+  "file": "en.wikipedia:Balloon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Balloon"
+ },
+ "objects/kite": {
+  "file": "en.wikipedia:Kite",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Kite"
+ },
+ "objects/teddy": {
+  "file": "en.wikipedia:Teddy bear",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Teddy_bear"
+ },
+ "objects/blocks": {
+  "file": "en.wikipedia:Toy block",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Toy_block"
+ },
+ "objects/crayon": {
+  "file": "en.wikipedia:Crayon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Crayon"
+ },
+ "objects/paintbrush": {
+  "file": "en.wikipedia:Paintbrush",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Paintbrush"
+ },
+ "objects/paper": {
+  "file": "en.wikipedia:Paper",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Paper"
+ },
+ "objects/ball": {
+  "file": "en.wikipedia:Football",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Football"
+ },
+ "objects/guitar": {
+  "file": "en.wikipedia:Classical guitar",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Classical_guitar"
+ },
+ "animals/sheep": {
+  "file": "en.wikipedia:Sheep",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Sheep"
+ },
+ "animals/pig": {
+  "file": "en.wikipedia:Pig",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Pig"
+ },
+ "animals/duck2": {
+  "file": "en.wikipedia:Goose",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Goose"
+ },
+ "animals/rooster": {
+  "file": "en.wikipedia:Rooster",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Chicken"
+ },
+ "animals/mouse": {
+  "file": "en.wikipedia:House mouse",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/House_mouse"
+ },
+ "animals/squirrel": {
+  "file": "en.wikipedia:Squirrel",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Squirrel"
+ },
+ "animals/deer": {
+  "file": "en.wikipedia:Deer",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Deer"
+ },
+ "animals/camel": {
+  "file": "en.wikipedia:Dromedary",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Dromedary"
+ },
+ "animals/donkey": {
+  "file": "en.wikipedia:Donkey",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Donkey"
+ },
+ "animals/bear": {
+  "file": "en.wikipedia:Brown bear",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Brown_bear"
+ },
+ "animals/wolf": {
+  "file": "en.wikipedia:Wolf",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Wolf"
+ },
+ "animals/fox": {
+  "file": "en.wikipedia:Red fox",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Red_fox"
+ },
+ "animals/hippo": {
+  "file": "en.wikipedia:Hippopotamus",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Hippopotamus"
+ },
+ "animals/rhino": {
+  "file": "en.wikipedia:Rhinoceros",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Rhinoceros"
+ },
+ "animals/buffalo": {
+  "file": "en.wikipedia:Water buffalo",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Water_buffalo"
+ },
+ "animals/crocodile": {
+  "file": "en.wikipedia:Crocodile",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Crocodile"
+ },
+ "animals/snake": {
+  "file": "en.wikipedia:Snake",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Snake"
+ },
+ "animals/lizard": {
+  "file": "en.wikipedia:Lizard",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Lizard"
+ },
+ "animals/shark": {
+  "file": "en.wikipedia:Shark",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Shark"
+ },
+ "animals/octopus": {
+  "file": "en.wikipedia:Octopus",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Octopus"
+ },
+ "animals/crab": {
+  "file": "en.wikipedia:Crab",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Crab"
+ },
+ "animals/shrimp": {
+  "file": "en.wikipedia:Shrimp",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Shrimp"
+ },
+ "animals/squid": {
+  "file": "en.wikipedia:Squid",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Squid"
+ },
+ "animals/jellyfish": {
+  "file": "en.wikipedia:Jellyfish",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Jellyfish"
+ },
+ "animals/starfish": {
+  "file": "en.wikipedia:Starfish",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Starfish"
+ },
+ "animals/whale": {
+  "file": "en.wikipedia:Whale",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Whale"
+ },
+ "animals/dolphin": {
+  "file": "en.wikipedia:Dolphin",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Dolphin"
+ },
+ "animals/seal": {
+  "file": "en.wikipedia:Pinniped",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Pinniped"
+ },
+ "animals/ostrich": {
+  "file": "en.wikipedia:Common ostrich",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Common_ostrich"
+ },
+ "animals/eagle": {
+  "file": "en.wikipedia:Eagle",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Eagle"
+ },
+ "animals/owl": {
+  "file": "en.wikipedia:Owl",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Owl"
+ },
+ "animals/parrot": {
+  "file": "en.wikipedia:Parrot",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Parrot"
+ },
+ "animals/bat": {
+  "file": "en.wikipedia:Bat",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Bat"
+ },
+ "animals/snail": {
+  "file": "en.wikipedia:Snail",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Snail"
+ },
+ "animals/ant": {
+  "file": "en.wikipedia:Ant",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Ant"
+ },
+ "animals/spider": {
+  "file": "en.wikipedia:Spider",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Spider"
+ },
+ "animals/mosquito": {
+  "file": "en.wikipedia:Mosquito",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Mosquito"
+ },
+ "animals/dragonfly": {
+  "file": "en.wikipedia:Dragonfly",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Dragonfly"
+ },
+ "animals/grasshopper": {
+  "file": "en.wikipedia:Grasshopper",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Grasshopper"
+ },
+ "animals/beetle": {
+  "file": "en.wikipedia:Beetle",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Beetle"
+ },
+ "animals/hamster": {
+  "file": "en.wikipedia:Golden hamster",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Golden_hamster"
+ },
+ "animals/ferret": {
+  "file": "en.wikipedia:Ferret",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Ferret"
+ },
+ "animals/hedgehog": {
+  "file": "en.wikipedia:Hedgehog",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Hedgehog"
+ },
+ "animals/raccoon": {
+  "file": "en.wikipedia:Raccoon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Raccoon"
+ },
+ "animals/sloth": {
+  "file": "en.wikipedia:Sloth",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Sloth"
+ },
+ "animals/koala": {
+  "file": "en.wikipedia:Koala",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Koala"
+ },
+ "animals/kangaroo": {
+  "file": "en.wikipedia:Kangaroo",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Kangaroo"
+ },
+ "animals/chimpanzee": {
+  "file": "en.wikipedia:Chimpanzee",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Chimpanzee"
+ },
+ "animals/gorilla": {
+  "file": "en.wikipedia:Gorilla",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Gorilla"
+ },
+ "animals/orangutan": {
+  "file": "en.wikipedia:Orangutan",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Orangutan"
+ },
+ "animals/hyena": {
+  "file": "en.wikipedia:Hyena",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Hyena"
+ },
+ "animals/cheetah": {
+  "file": "en.wikipedia:Cheetah",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Cheetah"
+ },
+ "animals/leopard": {
+  "file": "en.wikipedia:Leopard",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Leopard"
+ },
+ "animals/panther": {
+  "file": "en.wikipedia:Leopard",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Leopard"
+ },
+ "animals/bison": {
+  "file": "en.wikipedia:Bison",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Bison"
+ },
+ "animals/yak": {
+  "file": "en.wikipedia:Yak",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Yak"
+ },
+ "animals/llama": {
+  "file": "en.wikipedia:Llama",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Llama"
+ },
+ "animals/alpaca": {
+  "file": "en.wikipedia:Alpaca",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Alpaca"
+ },
+ "animals/goose": {
+  "file": "en.wikipedia:Goose",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Goose"
+ },
+ "animals/turkey": {
+  "file": "en.wikipedia:Turkey",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Turkey"
+ },
+ "animals/peacock2": {
+  "file": "File:Open wing basking position of Papilio arcturus Westwood, 1842 - Blue Peacock.jpg",
+  "license": "CC BY 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Subhendukhan\" title=\"User:Subhendukhan\">Subhendukhan</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:Open_wing_basking_position_of_Papilio_arcturus_Westwood,_1842_-_Blue_Peacock.jpg"
+ },
+ "animals/flamingo": {
+  "file": "en.wikipedia:Flamingo",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Flamingo"
+ },
+ "animals/stork": {
+  "file": "en.wikipedia:Stork",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Stork"
+ },
+ "animals/heron": {
+  "file": "en.wikipedia:Heron",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Heron"
+ },
+ "animals/swan": {
+  "file": "en.wikipedia:Swan",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Swan"
+ },
+ "animals/dove": {
+  "file": "en.wikipedia:Domestic pigeon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Domestic_pigeon"
+ },
+ "animals/woodpecker": {
+  "file": "en.wikipedia:Woodpecker",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Woodpecker"
+ },
+ "animals/frog2": {
+  "file": "en.wikipedia:Frog",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Frog"
+ },
+ "animals/toad": {
+  "file": "en.wikipedia:Toad",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Toad"
+ },
+ "animals/salamander": {
+  "file": "en.wikipedia:Salamander",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Salamander"
+ },
+ "animals/newt": {
+  "file": "en.wikipedia:Newt",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Newt"
+ },
+ "animals/chameleon": {
+  "file": "en.wikipedia:Chameleon",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Chameleon"
+ },
+ "animals/gecko": {
+  "file": "en.wikipedia:Gecko",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Gecko"
+ },
+ "animals/iguana": {
+  "file": "en.wikipedia:Iguana",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Iguana"
+ },
+ "animals/cobra": {
+  "file": "en.wikipedia:Indian cobra",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Indian_cobra"
+ },
+ "animals/alligator": {
+  "file": "en.wikipedia:Alligator",
+  "license": "Wikimedia (lihat halaman sumber)",
+  "artist": "",
+  "source": "https://en.wikipedia.org/wiki/Alligator"
+ },
+ "animals/sparrow": {
+  "file": "File:House sparrow male in Prospect Park (53532).jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rhododendrites\" title=\"User:Rhododendrites\">Rhododendrites</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg"
+ },
+ "animals/peacock": {
+  "file": "File:Paonroue.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+  "source": "https://commons.wikimedia.org/wiki/File:Paonroue.JPG"
+ }
+}
